@@ -1,6 +1,6 @@
 # mat-dong-ho
 
-Mười một mặt đồng hồ cho Amazfit GTR 3 (454x454, Zepp OS 1.0).
+Mặt đồng hồ cho Amazfit GTR 3 (454x454, Zepp OS 1.0).
 
 Cài: app Zepp > Hồ sơ > GTR 3 > Developer Mode > quét mã.
 
@@ -12,7 +12,9 @@ Cài: app Zepp > Hồ sơ > GTR 3 > Developer Mode > quét mã.
 
 Có bước chân và calo, cả trên màn luôn bật. Hình chạy theo mục tiêu đặt trong Zepp.
 
+<img src="ma-qr/bon-mat.jpg" width="900">
+
 | | |
 |:---:|:---:|
-| Dạo<br><img src="ma-qr/dao.png" width="220"> | Cà phê sữa đá<br><img src="ma-qr/ly.png" width="220"> |
-| Thêu<br><img src="ma-qr/theu.png" width="220"> | Ốc sên<br><img src="ma-qr/sen.png" width="220"> |
+| Dệt<br><img src="ma-qr/det.png" width="220"> | Cánh<br><img src="ma-qr/canh.png" width="220"> |
+| Rạng<br><img src="ma-qr/rang.png" width="220"> | Quỹ đạo<br><img src="ma-qr/quydao.png" width="220"> |
