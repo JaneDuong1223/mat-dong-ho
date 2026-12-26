@@ -12,9 +12,8 @@ Cài: app Zepp > Hồ sơ > GTR 3 > Developer Mode > quét mã.
 
 Có bước chân và calo, cả trên màn luôn bật. Hình chạy theo mục tiêu đặt trong Zepp.
 
-<img src="ma-qr/bon-mat.jpg" width="900">
+<img src="ma-qr/ba-mat.jpg" width="900">
 
-| | |
-|:---:|:---:|
-| Dệt<br><img src="ma-qr/det.png" width="220"> | Cánh<br><img src="ma-qr/canh.png" width="220"> |
-| Rạng<br><img src="ma-qr/rang.png" width="220"> | Quỹ đạo<br><img src="ma-qr/quydao.png" width="220"> |
+| | | |
+|:---:|:---:|:---:|
+| Dệt<br><img src="ma-qr/det.png" width="220"> | Rạng<br><img src="ma-qr/rang.png" width="220"> | Quỹ đạo<br><img src="ma-qr/quydao.png" width="220"> |
